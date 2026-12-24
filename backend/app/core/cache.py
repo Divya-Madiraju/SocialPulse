@@ -62,6 +62,13 @@ class CacheClient:
             self._memory[key] = (time.monotonic() + ttl_seconds, serialized)
 
     def invalidate_prefix(self, prefix: str) -> None:
+        if self._redis is not None:
+            try:
+                keys = list(self._redis.scan_iter(match=f"{prefix}*"))
+                if keys:
+                    self._redis.delete(*keys)
+            except Exception:
+                pass
         with self._lock:
             for k in list(self._memory.keys()):
                 if k.startswith(prefix):
