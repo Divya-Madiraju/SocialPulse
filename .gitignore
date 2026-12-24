@@ -1,0 +1,48 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+.venv/
+venv/
+env/
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+.coverage
+htmlcov/
+*.egg-info/
+dist/
+build/
+
+# Node / Frontend
+node_modules/
+frontend/dist/
+frontend/coverage/
+frontend/.vite/
+playwright-report/
+test-results/
+*.log
+
+# Environment / Secrets
+.env
+.env.local
+.env.*.local
+*.pem
+*.key
+
+# Local Databases / Runtime Artifacts
+*.db
+*.sqlite
+*.sqlite3
+backend/storage/
+ml_models/artifacts/*.joblib
+ml_models/artifacts/*.pkl
+reports_output/
+
+# IDE / OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
