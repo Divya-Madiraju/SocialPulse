@@ -6,7 +6,18 @@ from fastapi import FastAPI, Request
 from fastapi.middleware.cors import CORSMiddleware
 from fastapi.responses import JSONResponse
 
-from backend.app.api.v1 import admin, auth, data_ingestion, health, nlp, trends
+from backend.app.api.v1 import (
+    admin,
+    auth,
+    brands,
+    campaigns_alerts,
+    dashboard_reports,
+    data_ingestion,
+    health,
+    ml_safety,
+    nlp,
+    trends,
+)
 from backend.app.core.config import get_settings
 from backend.app.core.database import SessionLocal, init_db
 from backend.app.core.exceptions import SocialPulseError
@@ -80,6 +91,18 @@ def create_app() -> FastAPI:
     app.include_router(trends.trends_router, prefix=prefix)
     app.include_router(trends.topics_router, prefix=prefix)
     app.include_router(trends.viral_router, prefix=prefix)
+    app.include_router(brands.brands_router, prefix=prefix)
+    app.include_router(brands.competitors_router, prefix=prefix)
+    app.include_router(campaigns_alerts.campaigns_router, prefix=prefix)
+    app.include_router(campaigns_alerts.engagement_router, prefix=prefix)
+    app.include_router(campaigns_alerts.audience_router, prefix=prefix)
+    app.include_router(campaigns_alerts.alerts_router, prefix=prefix)
+    app.include_router(ml_safety.models_router, prefix=prefix)
+    app.include_router(ml_safety.ml_intel_router, prefix=prefix)
+    app.include_router(dashboard_reports.dashboard_router, prefix=prefix)
+    app.include_router(dashboard_reports.kpis_router, prefix=prefix)
+    app.include_router(dashboard_reports.reports_router, prefix=prefix)
+    app.include_router(dashboard_reports.quality_router, prefix=prefix)
 
     @app.get("/", tags=["Root"])
     def root() -> dict[str, str]:
