@@ -6,7 +6,7 @@ from fastapi import FastAPI, Request
 from fastapi.middleware.cors import CORSMiddleware
 from fastapi.responses import JSONResponse
 
-from backend.app.api.v1 import admin, auth, data_ingestion, health
+from backend.app.api.v1 import admin, auth, data_ingestion, health, nlp, trends
 from backend.app.core.config import get_settings
 from backend.app.core.database import SessionLocal, init_db
 from backend.app.core.exceptions import SocialPulseError
@@ -70,6 +70,16 @@ def create_app() -> FastAPI:
     app.include_router(data_ingestion.jobs_router, prefix=prefix)
     app.include_router(data_ingestion.content_router, prefix=prefix)
     app.include_router(data_ingestion.retention_router, prefix=prefix)
+    app.include_router(nlp.nlp_router, prefix=prefix)
+    app.include_router(nlp.sentiment_router, prefix=prefix)
+    app.include_router(nlp.emotion_router, prefix=prefix)
+    app.include_router(nlp.keyword_router, prefix=prefix)
+    app.include_router(nlp.hashtag_router, prefix=prefix)
+    app.include_router(nlp.entity_router, prefix=prefix)
+    app.include_router(nlp.summary_router, prefix=prefix)
+    app.include_router(trends.trends_router, prefix=prefix)
+    app.include_router(trends.topics_router, prefix=prefix)
+    app.include_router(trends.viral_router, prefix=prefix)
 
     @app.get("/", tags=["Root"])
     def root() -> dict[str, str]:
