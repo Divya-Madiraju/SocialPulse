@@ -1,6 +1,14 @@
 """SocialPulse SQLAlchemy ORM models registry."""
 
 from backend.app.core.database import Base
+from backend.app.models.brand_campaign import (
+    AlertRule,
+    BrandProfile,
+    Campaign,
+    CompetitorProfile,
+    CustomKPI,
+    Notification,
+)
 from backend.app.models.data_ingestion import (
     CollectionJob,
     ConnectorConfig,
@@ -20,6 +28,13 @@ from backend.app.models.identity import (
     RolePermission,
     User,
 )
+from backend.app.models.ml_quality import (
+    AnomalyRecord,
+    MLModelRecord,
+    ModelEvaluation,
+    SpamAnalysis,
+    ToxicityResult,
+)
 from backend.app.models.nlp import (
     AspectSentiment,
     DiscussionSummary,
@@ -29,6 +44,7 @@ from backend.app.models.nlp import (
     NamedEntity,
     SentimentResult,
 )
+from backend.app.models.reports import ReportRecord
 from backend.app.models.trends import (
     Topic,
     TopicAssignment,
@@ -38,12 +54,18 @@ from backend.app.models.trends import (
 )
 
 __all__ = [
+    "AlertRule",
+    "AnomalyRecord",
     "AspectSentiment",
     "AuditLog",
     "Base",
+    "BrandProfile",
+    "Campaign",
     "CollectionJob",
+    "CompetitorProfile",
     "ConnectorConfig",
     "ContentMetadata",
+    "CustomKPI",
     "DataRetentionPolicy",
     "DataSource",
     "DiscussionSummary",
@@ -51,18 +73,24 @@ __all__ = [
     "HashtagRecord",
     "ImportHistory",
     "KeywordRecord",
+    "MLModelRecord",
+    "ModelEvaluation",
     "NamedEntity",
+    "Notification",
     "Organization",
     "Permission",
     "ProcessedContent",
     "RawContent",
     "RefreshToken",
+    "ReportRecord",
     "Role",
     "RolePermission",
     "SentimentResult",
+    "SpamAnalysis",
     "Topic",
     "TopicAssignment",
     "TopicEvolutionEvent",
+    "ToxicityResult",
     "TrendRecord",
     "User",
     "ViralEvent",
