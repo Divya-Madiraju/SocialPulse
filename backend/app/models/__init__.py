@@ -20,8 +20,25 @@ from backend.app.models.identity import (
     RolePermission,
     User,
 )
+from backend.app.models.nlp import (
+    AspectSentiment,
+    DiscussionSummary,
+    EmotionResult,
+    HashtagRecord,
+    KeywordRecord,
+    NamedEntity,
+    SentimentResult,
+)
+from backend.app.models.trends import (
+    Topic,
+    TopicAssignment,
+    TopicEvolutionEvent,
+    TrendRecord,
+    ViralEvent,
+)
 
 __all__ = [
+    "AspectSentiment",
     "AuditLog",
     "Base",
     "CollectionJob",
@@ -29,7 +46,12 @@ __all__ = [
     "ContentMetadata",
     "DataRetentionPolicy",
     "DataSource",
+    "DiscussionSummary",
+    "EmotionResult",
+    "HashtagRecord",
     "ImportHistory",
+    "KeywordRecord",
+    "NamedEntity",
     "Organization",
     "Permission",
     "ProcessedContent",
@@ -37,5 +59,11 @@ __all__ = [
     "RefreshToken",
     "Role",
     "RolePermission",
+    "SentimentResult",
+    "Topic",
+    "TopicAssignment",
+    "TopicEvolutionEvent",
+    "TrendRecord",
     "User",
+    "ViralEvent",
 ]
