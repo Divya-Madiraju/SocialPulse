@@ -1,0 +1,1 @@
+"""Trend prediction intelligence package."""
