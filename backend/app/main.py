@@ -6,7 +6,7 @@ from fastapi import FastAPI, Request
 from fastapi.middleware.cors import CORSMiddleware
 from fastapi.responses import JSONResponse
 
-from backend.app.api.v1 import admin, auth, health
+from backend.app.api.v1 import admin, auth, data_ingestion, health
 from backend.app.core.config import get_settings
 from backend.app.core.database import SessionLocal, init_db
 from backend.app.core.exceptions import SocialPulseError
@@ -65,6 +65,11 @@ def create_app() -> FastAPI:
     app.include_router(admin.users_router, prefix=prefix)
     app.include_router(admin.roles_router, prefix=prefix)
     app.include_router(admin.audit_router, prefix=prefix)
+    app.include_router(data_ingestion.sources_router, prefix=prefix)
+    app.include_router(data_ingestion.imports_router, prefix=prefix)
+    app.include_router(data_ingestion.jobs_router, prefix=prefix)
+    app.include_router(data_ingestion.content_router, prefix=prefix)
+    app.include_router(data_ingestion.retention_router, prefix=prefix)
 
     @app.get("/", tags=["Root"])
     def root() -> dict[str, str]:
