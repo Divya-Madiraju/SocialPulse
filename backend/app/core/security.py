@@ -1,18 +1,18 @@
 """Security primitives: password hashing, JWT tokens, MFA TOTP, and credential encryption."""
 
 import base64
-from datetime import UTC, datetime, timedelta
 import hashlib
 import hmac
 import secrets
 import struct
 import time
-from typing import Any
 import uuid
+from datetime import UTC, datetime, timedelta
+from typing import Any
 
 import bcrypt
-from cryptography.fernet import Fernet, InvalidToken
 import jwt
+from cryptography.fernet import Fernet, InvalidToken
 
 from backend.app.core.config import get_settings
 from backend.app.core.exceptions import AuthenticationError

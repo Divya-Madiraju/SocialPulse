@@ -1,7 +1,7 @@
 """Spam and suspicious repetitive engagement pattern scoring."""
 
-from collections import Counter
 import re
+from collections import Counter
 from typing import Any
 
 _SPAM_PHRASES = (

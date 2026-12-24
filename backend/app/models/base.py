@@ -1,7 +1,7 @@
 """Reusable ORM model mixins for UUID keys, timestamps, and tenant isolation."""
 
-from datetime import UTC, datetime
 import uuid
+from datetime import UTC, datetime
 
 from sqlalchemy import Boolean, DateTime, ForeignKey, String
 from sqlalchemy.orm import Mapped, mapped_column

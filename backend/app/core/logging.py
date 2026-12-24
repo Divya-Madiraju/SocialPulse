@@ -1,10 +1,10 @@
 """Structured logging setup with request correlation context."""
 
-from contextvars import ContextVar
-from datetime import UTC, datetime
 import json
 import logging
 import sys
+from contextvars import ContextVar
+from datetime import UTC, datetime
 
 request_id_ctx: ContextVar[str] = ContextVar("request_id", default="-")
 
