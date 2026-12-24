@@ -1,0 +1,31 @@
+text,emotion
+"I am so happy and grateful for how smoothly everything worked today!",happiness
+"Pure joy seeing our community celebrate this milestone together!",happiness
+"What a cheerful and uplifting team update this morning.",happiness
+"I am furious about the unannounced outage and broken promises!",anger
+"So mad that support closed our ticket without fixing the bug.",anger
+"This unfair billing error makes me genuinely angry.",anger
+"Heartbroken to hear the neighborhood bookstore is closing permanently.",sadness
+"Feeling deeply disappointed and sad after losing all that progress.",sadness
+"It is genuinely tragic how poorly handled that shutdown was.",sadness
+"Worried and anxious that a security breach could expose our data.",fear
+"Scared about the sudden instability affecting our production servers.",fear
+"Nervous about the regulatory uncertainty facing small teams.",fear
+"Whoa I did not expect that dramatic plot twist at all!",surprise
+"Shocked and astonished by how fast the camera focused in pitch dark.",surprise
+"Totally surprised to see that unexpected feature announcement today.",surprise
+"Disgusting lack of transparency and gross disregard for user privacy.",disgust
+"Repulsed by the awful spam and manipulative clickbait flooding here.",disgust
+"That foul, rotten odor coming from the package was revolting.",disgust
+"Cannot wait to launch this project, feeling super pumped and excited!",excitement
+"Thrilled and energized for the upcoming product keynote tomorrow!",excitement
+"So hyped about trying out the new campaign analytics workspace!",excitement
+"Ugh this endless loading spinner and crashing export is so frustrating!",frustration
+"Fed up and stuck fighting confusing settings for over an hour.",frustration
+"Exasperated by repeated timeouts whenever I run a simple search.",frustration
+"We completely trust this reliable platform to protect our analytics data.",trust
+"Confident and assured in the team's dependable uptime and transparency.",trust
+"Solid, trustworthy engineering that consistently delivers on its word.",trust
+"Looking forward to next quarter's release with high anticipation.",anticipation
+"Eagerly awaiting the upcoming benchmark results and roadmap preview.",anticipation
+"Expecting promising innovations as the new research track kicks off.",anticipation

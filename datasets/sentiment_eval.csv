@@ -1,0 +1,61 @@
+text,label
+"I absolutely love how fast and reliable this analytics dashboard is!",positive
+"Excellent customer support, resolved our issue within ten minutes.",positive
+"Amazing battery life and crisp display quality on the new phone.",positive
+"Thrilled with the smooth onboarding workflow and helpful documentation.",positive
+"Best open-source NLP toolkit our team has used all year.",positive
+"Fantastic value for money and very intuitive user interface.",positive
+"Impressed by the accuracy, clean charts, and transparent confidence scores.",positive
+"Wonderful experience from start to finish, highly recommend it.",positive
+"Great performance under heavy batch uploads with zero errors.",positive
+"Super clean reporting export, saved our analysts hours every week.",positive
+"Delighted with the sustainable packaging initiative and product quality.",positive
+"Brilliant upgrade that significantly improved our campaign tracking speed.",positive
+"Happy to see strong privacy protections and clear source attribution.",positive
+"Awesome teamwork and steady uptime throughout the entire launch.",positive
+"Very satisfied with the responsive API and clear error messages.",positive
+"Really appreciate the thoughtful design and easy filter controls.",positive
+"Outstanding reliability and trustworthy monitoring alerts.",positive
+"Excited about the upcoming trend detection improvements!",positive
+"Good craftsmanship and durable build quality overall.",positive
+"Pleasantly surprised by how effortless the integration turned out.",positive
+"Terrible outage left our entire reporting workflow broken all morning.",negative
+"Awful customer service, waited four hours with no helpful reply.",negative
+"Disappointed by the sudden price hike without any new features.",negative
+"The mobile app keeps crashing every time I export a PDF.",negative
+"Frustrating billing bug charged our team twice this month.",negative
+"Worst product update yet, slow loading and confusing menus.",negative
+"Completely unacceptable downtime during our peak launch window.",negative
+"Poor documentation made setup painfully slow and error prone.",negative
+"Hate how cluttered and unreliable the new notification system feels.",negative
+"Bitter, watery flavor that tastes much worse than last year.",negative
+"Still waiting two weeks for a refund, zero accountability.",negative
+"Broken CSV validation silently drops valid rows without warnings.",negative
+"Overpriced subscription with disappointing analytics depth.",negative
+"Unreliable sync delays caused missed campaign alerts.",negative
+"Bad user experience with frequent login failures and timeouts.",negative
+"Annoying spam flooding our discussion feed every single hour.",negative
+"Weak camera performance in low light, totally regretting this purchase.",negative
+"Slow search queries make exploring large datasets miserable.",negative
+"Dangerous lack of permission controls in third-party plugins.",negative
+"Exhausted from chasing unresolved support tickets all week.",negative
+"The report covers quarterly revenue across three regional markets.",neutral
+"A new version of the REST API specification was published today.",neutral
+"Meeting starts at 2 PM UTC to review the ingestion schedule.",neutral
+"The dataset contains five hundred public forum records in CSV format.",neutral
+"Regulators released updated guidelines on enterprise data retention.",neutral
+"Users can filter records by date range, source type, and language.",neutral
+"Packaging transition is scheduled to begin next quarter in Europe.",neutral
+"The conference agenda includes sessions on topic modeling and search.",neutral
+"Documentation lists supported authentication headers and status codes.",neutral
+"Comparing two cloud vendors based on published feature matrices.",neutral
+"The export job finished processing 120 rows at 09:30 UTC.",neutral
+"Survey responses were collected between Monday and Friday.",neutral
+"Release notes mention updated default pagination size of fifty.",neutral
+"Public news feeds are polled every sixty minutes when enabled.",neutral
+"The benchmark script measures average latency across ten requests.",neutral
+"An FAQ section explains how synthetic sample records are labeled.",neutral
+"Version 2.1 introduces optional PostgreSQL full-text indexing.",neutral
+"The team tracks brand mentions alongside three competitor profiles.",neutral
+"Average word count per post in this archive is twenty-four words.",neutral
+"Scheduled maintenance window takes place this Sunday night.",neutral
